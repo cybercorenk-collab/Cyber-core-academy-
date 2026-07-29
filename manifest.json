@@ -1,0 +1,16 @@
+{
+  "name": "CyberCore Academy",
+  "short_name": "CyberCore",
+  "start_url": "/",
+  "background_color": "#050810",
+  "theme_color": "#050810",
+  "display": "standalone",
+  "description": "Practical cybersecurity, AI, and Python training.",
+  "icons": [
+    {
+      "src": "/assets/og-image.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
