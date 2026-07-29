@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CyberCore Academy — Master Cybersecurity & AI Skills Online</title>
+  <meta name="description" content="CyberCore Academy teaches practical cybersecurity, AI, Python, and ethical hacking — from beginner to advanced. Learn on your phone or computer. Join the waitlist." />
+  <meta name="keywords" content="cybersecurity course, ethical hacking, AI prompt engineering, python course, online academy" />
+  <meta name="author" content="CyberCore Academy" />
+  <link rel="canonical" href="https://www.cybercoreacademy.com/" />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CyberCore Academy — Master Cybersecurity & AI Skills">
+  <meta property="og:description" content="Practical cybersecurity, AI, and Python training. Learn anywhere. Join the waiting list today.">
+  <meta property="og:url" content="https://www.cybercoreacademy.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* ---------------------------
+       (CSS from snippet + completed tail)
+       --------------------------- */
+    :root{
+      --bg:            #050810;
+      --bg-alt:        #0a0f1e;
+      --surface:       #0d1424;
+      --surface-2:     #101a30;
+      --line:          #1c2740;
+      --text:          #dbe4f2;
+      --text-muted:    #8592ab;
+      --neon:          #35e6ff;
+      --neon-dim:      #1aa8c2;
+      --violet:        #7c6bff;
+      --amber:         #ffb454;
+      --green:         #4ade80;
+      --glass-bg:      rgba(13,20,36,.55);
+      --glass-border:  rgba(53,230,255,.14);
+      --font-display:  'Space Grotesk', sans-serif;
+      --font-body:     'Inter', sans-serif;
+      --font-mono:     'JetBrains Mono', monospace;
+      --radius:        10px;
+      --max-w:         1180px;
+      --shadow-soft:   0 30px 80px -40px rgba(0,0,0,.8);
+    }
+    [data-theme="light"]{
+      --bg:            #f4f7fb;
+      --bg-alt:        #eaf0f8;
+      --surface:       #ffffff;
+      --surface-2:     #f2f6fb;
+      --line:          #dbe4f2;
+      --text:          #101827;
+      --text-muted:    #5b6578;
+      --neon:          #0aa8c9;
+      --neon-dim:      #0a8aa8;
+      --violet:        #5b4fd6;
+      --amber:         #c98a2c;
+      --green:         #4ade80;
+      --glass-bg:      rgba(255,255,255,.65);
+      --glass-border:  rgba(10,168,201,.22);
+      --shadow-soft:   0 20px 60px -30px rgba(20,40,70,.25);
+    }
+    *{ box-sizing:border-box; margin:0; padding:0; }
+    html{ scroll-behavior:smooth; }
+    body{
+      background:var(--bg);
+      color:var(--text);
+      font-family:var(--font-body);
+      line-height:1.6;
+      overflow-x:hidden;
+      transition:background .35s ease, color .35s ease;
+    }
+    img,svg{ display:block; max-width:100%; }
+    a{ color:inherit; text-decoration:none; }
+    ul{ list-style:none; }
+    button{ font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+    input, select, textarea{ font-family:inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible{
+      outline:2px solid var(--neon); outline-offset:2px;
+    }
+    .skip-link{
+      position:absolute; left:-999px; top:0; background:var(--neon); color:#031017;
+      padding:10px 16px; z-index:999; font-weight:600; border-radius:0 0 8px 0;
+    }
+    .skip-link:focus{ left:0; }
+    .wrap{ max-width:var(--max-w); margin:0 auto; padding:0 24px; }
+    .eyebrow{ font-family:var(--font-mono); font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:var(--neon); }
+    .section-head{ max-width:640px; margin-bottom:48px; }
+    .section-head h2{ font-family:var(--font-display); font-size:clamp(1.6rem,3vw,2.4rem); font-weight:600; margin-top:10px; color:var(--text); }
+    .section-head p{ color:var(--text-muted); margin-top:12px; font-size:1.02rem; }
+    .center{ margin-left:auto; margin-right:auto; text-align:center; }
+    section{ position:relative; padding:96px 0; }
+    @media (max-width:640px){ section{ padding:64px 0; } }
+    @media (prefers-reduced-motion: reduce){
+      *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+    }
+    .glass{ background:var(--glass-bg); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border:1px solid var(--glass-border); }
+    #preloader{ position:fixed; inset:0; z-index:9999; background:var(--bg); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; transition:opacity .5s ease, visibility .5s ease; }
+    #preloader.hidden{ opacity:0; visibility:hidden; pointer-events:none; }
+    .loader-ring{ width:52px; height:52px; border:3px solid var(--line); border-top-color:var(--neon); border-radius:50%; animation:spin 0.9s linear infinite; }
+    @keyframes spin{ to{ transform:rotate(360deg); } }
+    #preloader span{ font-family:var(--font-mono); font-size:.78rem; color:var(--text-muted); letter-spacing:.1em; }
+    #circuit-bg{ position:fixed; inset:0; z-index:0; background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(53,230,255,.10), transparent 60%), linear-gradient(var(--bg), var(--bg)); pointer-events:none; transition:background .35s ease; }
+    #circuit-bg canvas{ position:absolute; inset:0; width:100%; height:100%; opacity:.55; }
+    header#nav{ position:sticky; top:0; z-index:100; background:var(--glass-bg); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+    .nav-inner{ display:flex; align-items:center; justify-content:space-between; height:72px; gap:16px; }
+    .logo{ display:flex; align-items:center; gap:10px; font-family:var(--font-display); font-weight:600; font-size:1.15rem; color:var(--text); flex-shrink:0; }
+    .logo .dot{ width:9px; height:9px; border-radius:2px; background:var(--neon); box-shadow:0 0 12px var(--neon); transform:rotate(45deg); }
+    .nav-links{ display:flex; gap:24px; align-items:center; }
+    .nav-links a{ font-size:.9rem; color:var(--text-muted); transition:color .2s; white-space:nowrap; }
+    .nav-links a:hover, .nav-links a:focus-visible{ color:var(--neon); }
+    .nav-cta{ background:var(--neon); color:#031017; font-weight:600; font-size:.86rem; padding:10px 18px; border-radius:6px; transition:transform .2s, box-shadow .2s; }
+    .nav-cta:hover{ transform:translateY(-1px); box-shadow:0 0 22px rgba(53,230,255,.45); }
+    .nav-toggle{ display:none; color:var(--text); font-size:1.4rem; }
+    .nav-tools{ display:flex; align-items:center; gap:10px; }
+    .icon-btn{ width:36px; height:36px; border-radius:8px; border:1px solid var(--line); color:var(--text-muted); display:flex; align-items:center; justify-content:center; font-size:1rem; transition:all .2s; }
+    .icon-btn:hover{ border-color:var(--neon); color:var(--neon); }
+    .lang-select{ background:var(--surface); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:.82rem; }
+    @media (max-width:960px){
+      .nav-links{
+        position:fixed; top:72px; left:0; right:0; bottom:0; background:var(--bg-alt); flex-direction:column; align-items:flex-start; justify-content:flex-start; padding:32px 24px; gap:20px; transform:translateX(100%); transition:transform .3s ease; border-top:1px solid var(--line); overflow-y:auto;
+      }
+      .nav-links.open{ transform:translateX(0); }
+      .nav-toggle{ display:block; }
+    }
+    .hero{ padding:110px 0 90px; z-index:10; position:relative; }
+    .hero-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center; }
+    @media (max-width:960px){ .hero-grid{ grid-template-columns:1fr; } }
+    .hero-copy .eyebrow{ display:inline-flex; align-items:center; gap:8px; }
+    .hero-copy .eyebrow::before{ content:''; width:6px; height:6px; background:var(--neon); border-radius:50%; box-shadow:0 0 8px var(--neon); animation:pulse-dot 2s infinite; }
+    @keyframes pulse-dot{ 0%,100%{opacity:1;} 50%{opacity:.3;} }
+    .hero-copy h1{ font-family:var(--font-display); font-size:clamp(2.3rem, 5.2vw, 3.6rem); font-weight:700; line-height:1.08; margin-top:18px; color:var(--text); }
+    .hero-copy h1 .accent{ color:var(--neon); text-shadow:0 0 30px rgba(53,230,255,.35); }
+    .hero-copy p.sub{ margin-top:22px; font-size:1.08rem; color:var(--text-muted); max-width:520px; }
+    .hero-actions{ display:flex; gap:16px; margin-top:34px; flex-wrap:wrap; }
+    .btn{ display:inline-flex; align-items:center; gap:8px; padding:14px 26px; border-radius:7px; font-weight:600; font-size:.95rem; transition:all .2s ease; }
+    .btn-primary{ background:var(--neon); color:#031017; }
+    .btn-primary:hover{ box-shadow:0 0 26px rgba(53,230,255,.5); transform:translateY(-2px); }
+    .btn-secondary{ background:transparent; color:var(--text); border:1px solid var(--line); }
+    .btn-secondary:hover{ border-color:var(--neon); color:var(--neon); }
+    .btn-block{ width:100%; justify-content:center; }
+    .btn-sm{ padding:10px 18px; font-size:.85rem; }
+    .terminal{ background:var(--surface); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow-soft); overflow:hidden; }
+    .terminal-bar{ display:flex; align-items:center; gap:8px; padding:12px 16px; background:var(--surface-2); border-bottom:1px solid var(--line); }
+    .terminal-bar span{ width:10px; height:10px; border-radius:50%; background:#3a4763; }
+    .terminal-bar span:nth-child(1){ background:#ff5f57; }
+    .terminal-bar span:nth-child(2){ background:#febc2e; }
+    .terminal-bar span:nth-child(3){ background:#28c840; }
+    .terminal-bar .path{ margin-left:12px; font-family:var(--font-mono); font-size:.75rem; color:var(--text-muted); }
+    .terminal-body{ padding:22px 20px; font-family:var(--font-mono); font-size:.87rem; min-height:260px; color:#b7d8e0; }
+    [data-theme="light"] .terminal-body{ color:#0a4a5c; }
+    .terminal-body .line{ margin-bottom:10px; white-space:pre-wrap; }
+    .terminal-body .prompt{ color:var(--neon); }
+    .terminal-body .ok{ color:var(--green); }
+    .features-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    @media (max-width:860px){ .features-grid{ grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:560px){ .features-grid{ grid-template-columns:1fr; } }
+    .feature-card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:28px 24px; transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+    .feature-card:hover{ transform:translateY(-4px); border-color:var(--neon-dim); box-shadow:0 18px 40px -22px rgba(53,230,255,.35); }
+    .feature-icon{ width:44px; height:44px; border-radius:8px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, rgba(53,230,255,.14), rgba(124,107,255,.10)); border:1px solid var(--line); margin-bottom:18px; }
+    .feature-icon svg{ width:22px; height:22px; stroke:var(--neon); }
+    .feature-card h3{ font-family:var(--font-display); font-size:1.08rem; color:var(--text); font-weight:600; }
+    .feature-card p{ margin-top:8px; color:var(--text-muted); font-size:.92rem; }
+    .about{ background:var(--bg-alt); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .about-grid{ display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
+    @media (max-width:860px){ .about-grid{ grid-template-columns:1fr; } }
+    .about-copy p{ color:var(--text-muted); margin-bottom:16px; }
+    .stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    @media (max-width:560px){ .stats{ grid-template-columns:1fr 1fr; } }
+    .stat-box{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:26px 18px; text-align:center; }
+    .stat-box .num{ font-family:var(--font-mono); font-size:2rem; font-weight:700; color:var(--neon); }
+    .founder-grid{ display:grid; grid-template-columns:.85fr 1.15fr; gap:50px; align-items:center; }
+    @media (max-width:860px){ .founder-grid{ grid-template-columns:1fr; } }
+    .founder-card{ border-radius:18px; padding:32px; text-align:center; }
+    .founder-photo{ width:150px; height:150px; margin:0 auto 20px; border-radius:50%; background:linear-gradient(135deg, rgba(53,230,255,.18), rgba(124,107,255,.14)); border:1px solid var(--glass-border); display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 6px rgba(53,230,255,.05); }
+    .founder-photo svg{ width:64px; height:64px; stroke:var(--neon); }
+    .founder-card h3{ font-family:var(--font-display); font-size:1.3rem; color:var(--text); }
+    .founder-card .role{ color:var(--neon); font-family:var(--font-mono); font-size:.78rem; margin-top:6px; letter-spacing:.05em; }
+    .roadmap{ position:relative; max-width:760px; margin:0 auto; }
+    .roadmap::before{ content:''; position:absolute; left:24px; top:0; bottom:0; width:2px; background:linear-gradient(var(--neon), var(--violet)); opacity:.35; }
+    @media (max-width:640px){ .roadmap::before{ left:19px; } }
+    .road-step{ position:relative; padding-left:70px; margin-bottom:42px; }
+    @media (max-width:640px){ .road-step{ padding-left:56px; } }
+    .road-step:last-child{ margin-bottom:0; }
+    .road-num{ position:absolute; left:0; top:0; width:50px; height:50px; border-radius:50%; background:var(--surface); border:1px solid var(--neon-dim); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:var(--neon); box-shadow:0 0 24px -8px rgba(53,230,255,.5); }
+    @media (max-width:640px){ .road-num{ width:40px; height:40px; font-size:.85rem; } }
+    .road-step h3{ font-family:var(--font-display); color:var(--text); font-size:1.15rem; }
+    .road-step .tag{ font-family:var(--font-mono); font-size:.7rem; color:var(--text-muted); margin-top:2px; display:block; }
+    .road-step p{ color:var(--text-muted); margin-top:8px; font-size:.92rem; max-width:560px; }
+    .pricing-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; align-items:stretch; }
+    @media (max-width:860px){ .pricing-grid{ grid-template-columns:1fr; } }
+    .price-card{ background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:32px 26px; display:flex; flex-direction:column; position:relative; transition:transform .25s, border-color .25s; }
+    .price-card:hover{ transform:translateY(-6px); }
+    .price-card.featured{ border-color:var(--neon); box-shadow:0 24px 60px -30px rgba(53,230,255,.45); }
+    .price-badge{ position:absolute; top:-13px; right:26px; background:var(--neon); color:#031017; font-size:.68rem; font-weight:700; padding:5px 12px; border-radius:20px; letter-spacing:.05em; }
+    .price-card h3{ font-family:var(--font-display); font-size:1.2rem; color:var(--text); }
+    .price-card .price{ margin-top:14px; font-family:var(--font-mono); }
+    .price-card .price .amount{ font-size:2.3rem; font-weight:700; color:var(--text); }
+    .price-card .price .per{ color:var(--text-muted); font-size:.85rem; }
+    .price-card .desc{ color:var(--text-muted); font-size:.88rem; margin-top:8px; }
+    .price-features{ margin-top:24px; flex-grow:1; display:flex; flex-direction:column; gap:12px; }
+    .price-features li{ display:flex; gap:10px; align-items:flex-start; font-size:.88rem; color:var(--text); }
+    .price-features li.disabled{ color:var(--text-muted); opacity:.55; }
+    .price-features .ic{ color:var(--neon); flex-shrink:0; font-family:var(--font-mono); }
+    .dash-mockup{ background:var(--surface); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow-soft); overflow:hidden; }
+    .dash-topbar{ display:flex; align-items:center; gap:10px; padding:14px 18px; background:var(--surface-2); border-bottom:1px solid var(--line); }
+    .dash-topbar span{ width:10px; height:10px; border-radius:50%; background:#3a4763; }
+    .dash-topbar span:nth-child(1){ background:#ff5f57; }
+    .dash-topbar span:nth-child(2){ background:#febc2e; }
+    .dash-topbar span:nth-child(3){ background:#28c840; }
+    .dash-topbar .path{ margin-left:8px; font-family:var(--font-mono); font-size:.72rem; color:var(--text-muted); }
+    .dash-body{ padding:28px; display:grid; grid-template-columns:1fr 360px; gap:18px; min-height:250px; }
+    @media (max-width:860px){ .dash-body{ grid-template-columns:1fr; } }
+    footer{ padding:36px 0; border-top:1px solid var(--line); background:transparent; color:var(--text-muted); }
+    .footer-inner{ display:flex; gap:20px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+    .logo-small{ display:flex; gap:8px; align-items:center; }
+    .sr-only{ position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
+    /* small utilities */
+    .mt-12{ margin-top:12px; }
+    .grid-2{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    @media (max-width:560px){ .grid-2{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="preloader" aria-hidden="true">
+    <div class="loader-ring" role="status" aria-label="Loading"></div>
+    <span>Loading CyberCore Academy…</span>
+  </div>
+
+  <div id="circuit-bg" aria-hidden="true"></div>
+
+  <header id="nav" role="banner" class="wrap">
+    <div class="nav-inner">
+      <a class="logo" href="/" aria-label="CyberCore Academy home"><span class="dot" aria-hidden="true"></span>CyberCore</a>
+      <nav role="navigation" aria-label="Primary navigation">
+        <div class="nav-links" id="navLinks">
+          <a href="#courses">Courses</a>
+          <a href="#about">About</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#pricing">Pricing</a>
+          <a class="nav-cta" href="#waitlist">Join waitlist</a>
+        </div>
+      </nav>
+      <div class="nav-tools">
+        <button id="themeToggle" class="icon-btn" aria-pressed="false" aria-label="Toggle theme">🌗</button>
+        <button id="navToggle" class="nav-toggle icon-btn" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Now enrolling</div>
+          <h1 id="hero-title">CyberCore Academy — Master Cybersecurity & AI Skills Online</h1>
+          <p class="sub">Practical hands-on training in ethical hacking, network security, Python automation, and AI prompt engineering. Learn on your schedule — mobile friendly.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#waitlist">Join Waitlist</a>
+            <a class="btn btn-secondary" href="#courses">See curriculum</a>
+          </div>
+
+          <div class="hero-meta mt-12">
+            <div><strong>10k+</strong><span>students</span></div>
+            <div><strong>50+</strong><span>hours of labs</span></div>
+            <div><strong>Certificate</strong><span>industry recognized</span></div>
+          </div>
+        </div>
+
+        <aside aria-label="terminal preview" class="terminal" role="region">
+          <div class="terminal-bar" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <span class="path">/home/cybercore/demo</span>
+          </div>
+          <div class="terminal-body" aria-live="polite">
+            <div class="line"><span class="prompt">$</span> Installing syllabus…</div>
+            <div class="line ok">✔ labs: 42</div>
+            <div class="line ok">✔ challenges: interactive CTFs</div>
+            <div class="line">Type <code>help</code> to begin</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" aria-labelledby="features-title" class="wrap">
+      <div class="section-head center">
+        <h2 id="features-title">What you'll learn</h2>
+        <p>From introductory Python and Linux to advanced pentesting, endpoint protection, and AI-driven threat hunting.</p>
+      </div>
+
+      <div class="features-grid" role="list">
+        <article class="feature-card" role="listitem" aria-labelledby="f1">
+          <div class="feature-icon" aria-hidden="true"><svg/></div>
+          <h3 id="f1">Hands-on Labs</h3>
+          <p>Live sandboxed labs that simulate real world infra and attack scenarios.</p>
+        </article>
+        <article class="feature-card" role="listitem" aria-labelledby="f2">
+          <div class="feature-icon" aria-hidden="true"><svg/></div>
+          <h3 id="f2">AI-powered learning</h3>
+          <p>Practical AI prompt engineering, automations, and threat hunting using ML tools.</p>
+        </article>
+        <article class="feature-card" role="listitem" aria-labelledby="f3">
+          <div class="feature-icon" aria-hidden="true"><svg/></div>
+          <h3 id="f3">Career support</h3>
+          <p>Interview prep, resume review, and connections to hiring partners.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about wrap" aria-labelledby="about-title">
+      <div class="section-head center">
+        <h2 id="about-title">About CyberCore</h2>
+        <p>We teach practical security and AI skills that map to real job tasks — no fluff, only projects.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>Courses built by practitioners with active experience in red/blue teams and AI research.</p>
+          <ul class="about-list">
+            <li><span class="check">•</span><span>Real infra labs</span></li>
+            <li><span class="check">•</span><span>Guided projects</span></li>
+            <li><span class="check">•</span><span>CTF-style challenges</span></li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="stat-box"><div class="num">98%</div><div class="label">satisfaction</div></div>
+          <div class="stat-box"><div class="num">24/7</div><div class="label">lab access</div></div>
+          <div class="stat-box"><div class="num">120+</div><div class="label">companies hiring</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="wrap" aria-labelledby="roadmap-title">
+      <div class="section-head center">
+        <h2 id="roadmap-title">Roadmap</h2>
+        <p>Progressive tracks for beginner to advanced learners with capstone projects.</p>
+      </div>
+      <div class="roadmap" role="list">
+        <div class="road-step" role="listitem">
+          <div class="road-num">1</div>
+          <h3>Foundations</h3>
+          <span class="tag">3 weeks</span>
+          <p>Linux, Python basics, networking fundamentals and secure coding intro.</p>
+        </div>
+        <div class="road-step" role="listitem">
+          <div class="road-num">2</div>
+          <h3>Offense & Defense</h3>
+          <span class="tag">6 weeks</span>
+          <p>Penetration testing labs, detection engineering, and SIEM hands-on.</p>
+        </div>
+        <div class="road-step" role="listitem">
+          <div class="road-num">3</div>
+          <h3>Capstone</h3>
+          <span class="tag">4 weeks</span>
+          <p>Team CTF and final project with employer showcase.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="wrap" aria-labelledby="pricing-title">
+      <div class="section-head center">
+        <h2 id="pricing-title">Pricing</h2>
+        <p>Transparent pricing with scholarships available for underrepresented learners.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Self-paced</h3>
+          <div class="price"><div class="amount">$49</div><div class="per">/month</div></div>
+          <p class="desc">Core course library and labs.</p>
+          <ul class="price-features">
+            <li><span class="ic">✔</span>Access to core labs</li>
+            <li><span class="ic">✔</span>Community</li>
+            <li class="disabled"><span class="ic">—</span>1:1 mentorship</li>
+          </ul>
+          <a class="btn btn-primary" href="#waitlist">Get started</a>
+        </div>
+
+        <div class="price-card featured">
+          <div class="price-badge">Popular</div>
+          <h3>Pro</h3>
+          <div class="price"><div class="amount">$129</div><div class="per">/month</div></div>
+          <p class="desc">Guided cohorts with projects and mentor feedback.</p>
+          <ul class="price-features">
+            <li><span class="ic">✔</span>All labs & projects</li>
+            <li><span class="ic">✔</span>Mentor hours</li>
+            <li><span class="ic">✔</span>Course certificate</li>
+          </ul>
+          <a class="btn btn-primary" href="#waitlist">Join cohort</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Enterprise</h3>
+          <div class="price"><div class="amount">Contact</div><div class="per">sales</div></div>
+          <p class="desc">Team training and private labs.</p>
+          <ul class="price-features">
+            <li><span class="ic">✔</span>Custom labs</li>
+            <li class="disabled"><span class="ic">—</span>Per-seat billing</li>
+          </ul>
+          <a class="btn btn-secondary" href="#contact">Contact sales</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo" class="wrap">
+    <div class="footer-inner">
+      <div class="logo-small"><span class="dot" aria-hidden="true"></span><span>CyberCore Academy</span></div>
+      <div>&copy; <span id="year"></span> CyberCore Academy — <a href="#privacy">Privacy</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // small runtime: preloader, theme toggle, nav toggle
+    document.addEventListener('DOMContentLoaded', () => {
+      const pre = document.getElementById('preloader');
+      setTimeout(()=> pre.classList.add('hidden'), 400);
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const themeToggle = document.getElementById('themeToggle');
+      themeToggle.addEventListener('click', () => {
+        const html = document.documentElement;
+        const isLight = html.getAttribute('data-theme') === 'light';
+        html.setAttribute('data-theme', isLight ? 'dark' : 'light');
+        themeToggle.setAttribute('aria-pressed', String(!isLight));
+      });
+
+      const navToggle = document.getElementById('navToggle');
+      const navLinks = document.getElementById('navLinks');
+      navToggle.addEventListener('click', () => {
+        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!expanded));
+        navLinks.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>
